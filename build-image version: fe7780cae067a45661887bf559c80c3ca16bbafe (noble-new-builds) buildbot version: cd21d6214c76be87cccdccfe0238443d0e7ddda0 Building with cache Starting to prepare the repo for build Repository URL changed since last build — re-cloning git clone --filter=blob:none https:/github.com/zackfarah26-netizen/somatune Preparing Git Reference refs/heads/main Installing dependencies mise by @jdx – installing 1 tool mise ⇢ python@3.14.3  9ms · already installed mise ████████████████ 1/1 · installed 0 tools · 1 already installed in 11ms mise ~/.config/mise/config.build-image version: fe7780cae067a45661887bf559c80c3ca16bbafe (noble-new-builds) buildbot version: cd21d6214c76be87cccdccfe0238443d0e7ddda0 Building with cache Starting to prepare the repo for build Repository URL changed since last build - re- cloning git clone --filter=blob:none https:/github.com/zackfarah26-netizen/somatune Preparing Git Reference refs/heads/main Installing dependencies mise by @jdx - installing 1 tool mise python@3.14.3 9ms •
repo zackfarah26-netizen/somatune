@@ -1,0 +1,53 @@
+build-image version:
+fe7780cae067a45661887bf559c80c3ca16bbafe (noble-new-builds) buildbot version:
+cd21d6214c76be87cccdccfe0238443d0e7ddda0
+Building with cache
+Starting to prepare the repo for build
+Repository URL changed since last build - re-
+cloning
+git clone --filter=blob:none
+https://github.com/zackfarah26-netizen/somatune
+Preparing Git Reference refs/heads/main
+Installing dependencies
+mise by @jdx - installing 1 tool
+mise python@3.14.3 9ms • already installed
+mise
+1/1 • installed 0 tools •
+1 already installed in 11ms
+mise ~/.config/mise/config.toml tools:
+python@3.14.3
+mise by @jdx - installing 1 tool
+mise ruby@3.4.13 6ms • already installed
+mise
+1/1 • installed 0 tools •
+1
+already installed in 6ms
+mise ~/.config/mise/config.toml tools:
+ruby@3.4.13
+mise by @jdx - installing 1 tool
+mise go@1.26.2
+3ms • already installed
+mise
+1/1 • installed 0 tools •
+1 already installed in 5ms
+mise ~/.config/mise/config.toml tools: go@1.26.2 v24.24.0 is already installed.
+Now using node v24.24.0 (npm v11.21.3)
+Enabling Node.js Corepack
+Starting post processing
+Skipping form detection
+Post processing - header rules
+Post processing - redirect rules
+Post processing done
+Section completed: postprocessing
+Successfully installed dependencies
+Detected 0 framework(s)
+No build steps found, continuing to publishing
+Starting to deploy site from Calculating files to upload
+0 new file(s) to upload
+0 new function(s) to upload
+Section completed: deploying
+Section completed: building
+Uploading cache of size 1.4MB
+Site is live
+Section completed: cleanup
+Finished processing build request in 3.684s
